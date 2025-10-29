@@ -1,0 +1,2505 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:xmltoics
+X-WR-CALNAME:Calendar
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+DTSTART:19810329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19961027T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART:20251027T080000
+DTEND:20251027T193000
+UID:2300709-0
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251222T080000
+DTEND:20251222T193000
+UID:2300709-1
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250908T090000
+DTEND:20250908T110000
+UID:1567446-2
+SUMMARY:Réunion de rentrée - HERNANDEZ\, Nicolas\, JABER\, Guilhem\, LE 
+ CAPITAINE\, Hoel\, MOLLI\, Hala\, MOLLI\, Pascal\, PATUREL\, Eric\, PERREI
+ RA DA SILVA\, Matthieu\, PRZYBYLSKI\, Anthony\, QUINIOU\, Solen\, RICORDEL
+ \, Vincent\, SUNYE\, Gerson
+LOCATION:Amphi E - Maryam MIRZAKHANI (Bât 1-Admin)
+DESCRIPTION:\nPersonnel : HERNANDEZ\, Nicolas\, JABER\, Guilhem\, LE CAPIT
+ AINE\, Hoel\, MOLLI\, Hala\, MOLLI\, Pascal\, PATUREL\, Eric\, PERREIRA DA
+  SILVA\, Matthieu\, PRZYBYLSKI\, Anthony\, QUINIOU\, Solen\, RICORDEL\, Vi
+ ncent\, SUNYE\, Gerson\nGroupe : M1CMI-OPTIM\, M1INFO\nSalle : Amphi E - M
+ aryam MIRZAKHANI (Bât 1-Admin)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250915T093000
+DTEND:20250915T105000
+UID:1630134-3
+SUMMARY:CM info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:Amphi G - Rose DIENG-KUNTZ (Bât 28)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO\nSalle : Amphi G - Rose DIENG-KUNTZ (B
+ ât 28)\nRemarques : 10h40-9h20-4 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250922T093000
+DTEND:20250922T105000
+UID:1630135-4
+SUMMARY:CM info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO\nSalle : AMPHI Louis PASTEUR (Bât 2)\
+ nRemarques : 10h40-9h20-4 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251006T093000
+DTEND:20251006T105000
+UID:2056486-5
+SUMMARY:CM info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO\nSalle : AMPHI Louis PASTEUR (Bât 2)\
+ nRemarques : 10h40-9h20-4 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251013T093000
+DTEND:20251013T105000
+UID:2056487-6
+SUMMARY:CM info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:Amphi F - Rosalind Franklin (Bât 28)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO\nSalle : Amphi F - Rosalind Franklin (
+ Bât 28)\nRemarques : 10h40-9h20-4 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251215T093000
+DTEND:20251215T113000
+UID:2325576-7
+SUMMARY:Contrôle continu - Web sémantique - Web des données (XMS1IE072)
+ \, HALA\, Skaf\, MONTOYA CASTILLO\, Gabriela
+LOCATION:Amphi A - Blaise PASCAL (Bât 1-Admin)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : HALA\, Skaf\, MONTOYA CASTILLO\, Gabriela\nGroupe : CC\, M1INFO
+ \nSalle : Amphi A - Blaise PASCAL (Bât 1-Admin)\nRemarques : 9\,33/6\,66/
+ 8\,66
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250908T110000
+DTEND:20250908T120000
+UID:2143846-8
+SUMMARY:Réunion de rentrée - LE CAPITAINE\, Hoel\, PERREIRA DA SILVA\, M
+ atthieu\, QUINIOU\, Solen
+LOCATION:Amphi D - Irène JOLIOT-CURIE (Bât 1-Admin)
+DESCRIPTION:\nPersonnel : LE CAPITAINE\, Hoel\, PERREIRA DA SILVA\, Matthi
+ eu\, QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : Amphi D - I
+ rène JOLIOT-CURIE (Bât 1-Admin)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250915T110000
+DTEND:20250915T122000
+UID:2056271-9
+SUMMARY:CM info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:Amphi G - Rose DIENG-KUNTZ (Bât 28)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO\nSalle : Amphi G - Rose DIENG-KUNTZ (B
+ ât 28)\nRemarques : 10h40-9h20-4 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250922T110000
+DTEND:20250922T122000
+UID:2056473-10
+SUMMARY:CM info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO\nSalle : AMPHI Louis PASTEUR (Bât 2)\
+ nRemarques : 10h40-9h20-4 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251006T110000
+DTEND:20251006T122000
+UID:2056490-11
+SUMMARY:CM info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO\nSalle : AMPHI Louis PASTEUR (Bât 2)\
+ nRemarques : 10h40-9h20-4 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251013T110000
+DTEND:20251013T122000
+UID:2056511-12
+SUMMARY:CM info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:Amphi F - Rosalind Franklin (Bât 28)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO\nSalle : Amphi F - Rosalind Franklin (
+ Bât 28)\nRemarques : 10h40-9h20-4 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251110T110000
+DTEND:20251110T122000
+UID:2325460-13
+SUMMARY:Contrôle continu - Structures et stratégies pour la résolution 
+ de pro (XMS1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 215 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : CC\, M1ATAL\, M1DS\
+ , M1VICO\nSalle : sa TD 215 (Bât 26- 1er ét.)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251208T133000
+DTEND:20251208T153000
+UID:2325564-14
+SUMMARY:Contrôle continu - Développement et exploitation - Dev0ps et Dat
+ a0ps (XMS1IE080)\, MOLLI\, Martin
+LOCATION:salle info I125-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : MOLLI\, Martin\nGroupe : CC\, M1INFO 1B2\nSalle
+  : salle info I125-vidéo (Bât 15-C I E)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250922T140000
+DTEND:20250922T152000
+UID:2156594-15
+SUMMARY:TD info - Graphes et Complexité (XMS1IE010)\, BECHET\, Denis
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : B
+ ECHET\, Denis\nGroupe : M1INFO TD3\nSalle : sa TD 20 (Bât 18-B U)\nRemarq
+ ues : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250929T140000
+DTEND:20250929T152000
+UID:2158486-16
+SUMMARY:TD info - Graphes et Complexité (XMS1IE010)\, BECHET\, Denis
+LOCATION:sa TD 23 (Bât 18-B U)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : B
+ ECHET\, Denis\nGroupe : M1INFO TD3\nSalle : sa TD 23 (Bât 18-B U)\nRemarq
+ ues : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251006T140000
+DTEND:20251006T152000
+UID:2325435-17
+SUMMARY:TD info - Graphes et Complexité (XMS1IE010)\, BECHET\, Denis
+LOCATION:sa TD 23 (Bât 18-B U)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : B
+ ECHET\, Denis\nGroupe : M1INFO TD3\nSalle : sa TD 23 (Bât 18-B U)\nRemarq
+ ues : 10h40-9h20-4 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251013T140000
+DTEND:20251013T152000
+UID:2325472-18
+SUMMARY:TD info - Graphes et Complexité (XMS1IE010)\, BECHET\, Denis
+LOCATION:sa TD 23 (Bât 18-B U)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : B
+ ECHET\, Denis\nGroupe : M1INFO TD3\nSalle : sa TD 23 (Bât 18-B U)\nRemarq
+ ues : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251103T140000
+DTEND:20251103T152000
+UID:2057844-19
+SUMMARY:CM info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:Salle Manquante
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : Salle Manquante\nRemarques :  10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251110T140000
+DTEND:20251110T152000
+UID:2057842-20
+SUMMARY:CM info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD visio U4/Badge (Bât 2)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD visio U4/Badge (Bât 2)\nRemarques :  10h40-5h20
+ -8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251124T140000
+DTEND:20251124T152000
+UID:2198363-21
+SUMMARY:CM info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD visio U4/Badge (Bât 2)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD visio U4/Badge (Bât 2)\nRemarques : 10h40-5h20-
+ 8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251201T140000
+DTEND:20251201T152000
+UID:2057841-22
+SUMMARY:CM info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 45 (Bât 14)\nRemarques :  10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250922T153000
+DTEND:20250922T165000
+UID:2329838-23
+SUMMARY:TD info - Graphes et Complexité (XMS1IE010)\, BECHET\, Denis
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : B
+ ECHET\, Denis\nGroupe : M1INFO TD3\nSalle : sa TD 20 (Bât 18-B U)\nRemarq
+ ues : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250929T153000
+DTEND:20250929T165000
+UID:2325376-24
+SUMMARY:TD info - Graphes et Complexité (XMS1IE010)\, BECHET\, Denis
+LOCATION:sa TD 23 (Bât 18-B U)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : B
+ ECHET\, Denis\nGroupe : M1INFO TD3\nSalle : sa TD 23 (Bât 18-B U)\nRemarq
+ ues : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251013T153000
+DTEND:20251013T165000
+UID:2325474-25
+SUMMARY:TD info - Graphes et Complexité (XMS1IE010)\, BECHET\, Denis
+LOCATION:sa TD 23 (Bât 18-B U)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : B
+ ECHET\, Denis\nGroupe : M1INFO TD3\nSalle : sa TD 23 (Bât 18-B U)\nRemarq
+ ues : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251103T153000
+DTEND:20251103T165000
+UID:1651801-26
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info S049badge-vidéo (Bât 14)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info S049badge-vidéo (Bât 14)\nRemarques : GR1
+  10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251110T153000
+DTEND:20251110T165000
+UID:2057850-27
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info I03-vidéo (Bât 15-C I E)\nRemarques :  10
+ h40-5h20-8 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251124T153000
+DTEND:20251124T165000
+UID:2060289-28
+SUMMARY:TD info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD visio U4/Badge (Bât 2)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD visio U4/Badge (Bât 2)\nRemarques : GP 1 10h40-
+ 5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251201T153000
+DTEND:20251201T165000
+UID:2057851-29
+SUMMARY:TD info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 45 (Bât 14)\nRemarques :  10h40-5h20-8 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251208T160000
+DTEND:20251208T183000
+UID:2223557-30
+SUMMARY:TD info - Applications industrielles sur les données (XMS1IE043)\
+ , TARRIDE\, Solène
+LOCATION:sa TD 22 (Bât 18-B U)
+DESCRIPTION:\nMatière : Applications industrielles sur les données (XMS1
+ IE043)\nPersonnel : TARRIDE\, Solène\nGroupe : M1ATAL\, M1DS\, M1VICO\nSa
+ lle : sa TD 22 (Bât 18-B U)\nRemarques : 0-5h20-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250922T170000
+DTEND:20250922T182000
+UID:2325294-31
+SUMMARY:TP info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:salle info I011-vidéo/badge (Bât 15-C I E)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO 1B2\nSalle : salle info I011-vidéo/ba
+ dge (Bât 15-C I E)\nRemarques : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250929T170000
+DTEND:20250929T182000
+UID:2325382-32
+SUMMARY:TP info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:salle info I121-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO 1B2\nSalle : salle info I121-vidéo (B
+ ât 15-C I E)\nRemarques : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251013T170000
+DTEND:20251013T182000
+UID:2158498-33
+SUMMARY:TP info - Graphes et Complexité (XMS1IE010)\, RUSU-ROBINI\, Irena
+LOCATION:salle info I121-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : R
+ USU-ROBINI\, Irena\nGroupe : M1INFO 1B2\nSalle : salle info I121-vidéo (B
+ ât 15-C I E)\nRemarques : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251103T170000
+DTEND:20251103T182000
+UID:2057871-34
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info S049badge-vidéo (Bât 14)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info S049badge-vidéo (Bât 14)\nRemarques : GR2
+  10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251110T170000
+DTEND:20251110T182000
+UID:2057853-35
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info I03-vidéo (Bât 15-C I E)\nRemarques :  10
+ h40-5h20-8 GR2
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251124T170000
+DTEND:20251124T182000
+UID:2198365-36
+SUMMARY:TD info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD visio U4/Badge (Bât 2)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD visio U4/Badge (Bât 2)\nRemarques : GP 2 10h40-
+ 5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251201T170000
+DTEND:20251201T182000
+UID:2057838-37
+SUMMARY:TD info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 45 (Bât 14)\nRemarques :  10h40-5h20-8 GR2
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251028T080000
+DTEND:20251028T193000
+UID:2300710-38
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251223T080000
+DTEND:20251223T193000
+UID:2300710-39
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250909T093000
+DTEND:20250909T105000
+UID:1602818-40
+SUMMARY:CM info - Web sémantique - Web des données (XMS1IE072)\, MOLLI\,
+  Hala
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MOLLI\, Hala\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle :
+  sa TD U5 (Bât 2)\nRemarques : 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250916T093000
+DTEND:20250916T105000
+UID:1682757-41
+SUMMARY:CM info - Web sémantique - Web des données (XMS1IE072)\, MOLLI\,
+  Hala
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MOLLI\, Hala\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle :
+  sa TD U5 (Bât 2)\nRemarques : 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250923T093000
+DTEND:20250923T105000
+UID:2053851-42
+SUMMARY:CM info - Web sémantique - Web des données (XMS1IE072)\, MOLLI\,
+  Hala
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MOLLI\, Hala\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle :
+  sa TD U5 (Bât 2)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250930T093000
+DTEND:20250930T105000
+UID:1667671-43
+SUMMARY:CM info - Web sémantique - Web des données (XMS1IE072)\, MOLLI\,
+  Hala
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MOLLI\, Hala\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle :
+  sa TD 212 (Bât 26- 1er ét.)\nRemarques : 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251007T093000
+DTEND:20251007T105000
+UID:1639482-44
+SUMMARY:CM info - Web sémantique - Web des données (XMS1IE072)\, MOLLI\,
+  Hala
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MOLLI\, Hala\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle :
+  sa TD U5 (Bât 2)\nRemarques : 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251021T093000
+DTEND:20251021T105000
+UID:1683064-45
+SUMMARY:CM info - Web sémantique - Web des données (XMS1IE072)\, MOLLI\,
+  Hala
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MOLLI\, Hala\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle :
+  sa TD 45 (Bât 14)\nRemarques : 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251118T093000
+DTEND:20251118T105000
+UID:1708633-46
+SUMMARY:TD info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD 201-badge (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 201-badg
+ e (Bât 26- 1er ét.)\nRemarques : GROUPE 2 8-8-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251216T093000
+DTEND:20251216T122000
+UID:2325579-47
+SUMMARY:Contrôle continu - Développement et exploitation - Dev0ps et Dat
+ a0ps (XMS1IE080)\, BOUSSE\, Erwan
+LOCATION:Amphi A - Blaise PASCAL (Bât 1-Admin)\, Amphi B Gilles KAHN (Bâ
+ t 1-Admin)\, sa TD B (Bât 1-Admin)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : BOUSSE\, Erwan\nGroupe : CC\, M1INFO\nSalle : A
+ mphi A - Blaise PASCAL (Bât 1-Admin)\, Amphi B Gilles KAHN (Bât 1-Admin)
+ \, sa TD B (Bât 1-Admin)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250909T110000
+DTEND:20250909T122000
+UID:1602820-48
+SUMMARY:CM info - Web sémantique - Web des données (XMS1IE072)\, MOLLI\,
+  Hala
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MOLLI\, Hala\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle :
+  sa TD U5 (Bât 2)\nRemarques : 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250916T110000
+DTEND:20250916T122000
+UID:1602837-49
+SUMMARY:CM info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle : sa TD
+  U5 (Bât 2)\nRemarques : 8-8-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250923T110000
+DTEND:20250923T122000
+UID:2054377-50
+SUMMARY:CM info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle : sa TD
+  U5 (Bât 2)\nRemarques : 8-8-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250930T110000
+DTEND:20250930T122000
+UID:2054378-51
+SUMMARY:CM info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle : sa TD
+  U5 (Bât 2)\nRemarques : 8-8-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251007T110000
+DTEND:20251007T122000
+UID:2054379-52
+SUMMARY:CM info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle : sa TD
+  U5 (Bât 2)\nRemarques : 8-8-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251021T110000
+DTEND:20251021T122000
+UID:2054417-53
+SUMMARY:CM info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle : sa TD
+  212 (Bât 26- 1er ét.)\nRemarques : 8-8-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251118T110000
+DTEND:20251118T122000
+UID:1708622-54
+SUMMARY:TD info - Web sémantique - Web des données (XMS1IE072)\, MONTOYA
+  CASTILLO\, Gabriela
+LOCATION:sa TD 23 (Bât 18-B U)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MONTOYA CASTILLO\, Gabriela\nGroupe : M1ATAL\, M1DS\, M1VICO\nS
+ alle : sa TD 23 (Bât 18-B U)\nRemarques : GROUPE 2 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251202T110000
+DTEND:20251202T122000
+UID:2325547-55
+SUMMARY:Contrôle continu - Structures et stratégies pour la résolution 
+ de pro (XMS1IE041)\, QUINIOU\, Solen
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : AMPHI Louis PASTEUR (Bât 2)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251209T110000
+DTEND:20251209T122000
+UID:2225055-56
+SUMMARY:CM info - Web sémantique - Web des données (XMS1IE072)\, MOLLI\,
+  Hala
+LOCATION:Amphi 121-vidéo (Bât 26- RdC)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MOLLI\, Hala\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1SMART COMPUTI
+ NG\, M1VICO\nSalle : Amphi 121-vidéo (Bât 26- RdC)\nRemarques : 9\,33/6\
+ ,66/8\,66
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250909T140000
+DTEND:20250909T165000
+UID:2307546-57
+SUMMARY:Evènementiel
+LOCATION:
+DESCRIPTION:\nGroupe : évènements campus Lombarderie\, L1\, L2\, L3\, M1
+ \, M2\nRemarques : Festivités entrées Nantes Université
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250916T140000
+DTEND:20250916T152000
+UID:2054200-58
+SUMMARY:TD info - Web sémantique - Web des données (XMS1IE072)\, MONTOYA
+  CASTILLO\, Gabriela
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MONTOYA CASTILLO\, Gabriela\nGroupe : M1INFO 1B1\, M1INFO 1B2\n
+ Salle : sa TD U5 (Bât 2)\nRemarques : 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250923T140000
+DTEND:20250923T152000
+UID:2053864-59
+SUMMARY:TD info - Web sémantique - Web des données (XMS1IE072)\, MONTOYA
+  CASTILLO\, Gabriela
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MONTOYA CASTILLO\, Gabriela\nGroupe : M1INFO 1B1\, M1INFO 1B2\n
+ Salle : sa TD 212 (Bât 26- 1er ét.)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250930T140000
+DTEND:20250930T152000
+UID:2676130-60
+SUMMARY:TP info - Web sémantique - Web des données (XMS1IE072)\, PHAM\, 
+ Thi Hoang Thi
+LOCATION:salle info I125-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : PHAM\, Thi Hoang Thi\nGroupe : M1INFO 1B2\nSalle : salle info I
+ 125-vidéo (Bât 15-C I E)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251007T140000
+DTEND:20251007T152000
+UID:2054241-61
+SUMMARY:TD info - Web sémantique - Web des données (XMS1IE072)\, MONTOYA
+  CASTILLO\, Gabriela
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MONTOYA CASTILLO\, Gabriela\nGroupe : M1INFO 1B1\, M1INFO 1B2\n
+ Salle : sa TD 45 (Bât 14)\nRemarques : 9h20-6h40-8h40 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251014T140000
+DTEND:20251014T152000
+UID:2184044-62
+SUMMARY:TP info - Données massives et cloud (XMS1IE071)\, BOISTEAU-DESSDE
+ VISES\, Erwan
+LOCATION:salle info I042-vidéo (Bât 14)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : BOISTEAU-DESSDEVISES\, Erwan\nGroupe : M1INFO 1B2\nSalle : salle info I
+ 042-vidéo (Bât 14)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251021T140000
+DTEND:20251021T152000
+UID:2053911-63
+SUMMARY:TD info - Web sémantique - Web des données (XMS1IE072)\, MONTOYA
+  CASTILLO\, Gabriela
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nP
+ ersonnel : MONTOYA CASTILLO\, Gabriela\nGroupe : M1INFO 1B1\, M1INFO 1B2\n
+ Salle : sa TD 45 (Bât 14)\nRemarques : 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251118T140000
+DTEND:20251118T152000
+UID:2057843-64
+SUMMARY:CM info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD visio U4/Badge (Bât 2)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD visio U4/Badge (Bât 2)\nRemarques :  10h40-5h20
+ -8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251202T140000
+DTEND:20251202T152000
+UID:2057845-65
+SUMMARY:CM info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 45 (Bât 14)\nRemarques :  10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251216T140000
+DTEND:20251216T152000
+UID:1651802-66
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info I121-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info I121-vidéo (Bât 15-C I E)\nRemarques : GP
+ 1 10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251209T141000
+DTEND:20251209T153000
+UID:2057846-67
+SUMMARY:CM info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 41 (Bât 14)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 41 (Bât 14)\nRemarques :  10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250916T153000
+DTEND:20250916T165000
+UID:1683065-68
+SUMMARY:TD info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1INFO 1B1\, M1INFO 1B2\nSalle : sa TD U5 (Bâ
+ t 2)\nRemarques : 8-8-8 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250923T153000
+DTEND:20250923T165000
+UID:1683066-69
+SUMMARY:TD info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1INFO 1B1\, M1INFO 1B2\nSalle : sa TD 212 (B
+ ât 26- 1er ét.)\nRemarques : 8-8-8 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250930T153000
+DTEND:20250930T165000
+UID:2702309-70
+SUMMARY:TP info - Données massives et cloud (XMS1IE071)\, BOISTEAU-DESSDE
+ VISES\, Erwan
+LOCATION:salle info I01-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : BOISTEAU-DESSDEVISES\, Erwan\nGroupe : M1INFO 1B2\nSalle : salle info I
+ 01-vidéo (Bât 15-C I E)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251007T153000
+DTEND:20251007T165000
+UID:1683067-71
+SUMMARY:TD info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1INFO 1B1\, M1INFO 1B2\nSalle : sa TD 45 (Bâ
+ t 14)\nRemarques : 8-8-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251014T153000
+DTEND:20251014T165000
+UID:2183845-72
+SUMMARY:TP info - Web sémantique - Web des données (XMS1IE072)
+LOCATION:salle info I042-vidéo (Bât 14)
+DESCRIPTION:\nMatière : Web sémantique - Web des données (XMS1IE072)\nG
+ roupe : M1INFO 1B2\nSalle : salle info I042-vidéo (Bât 14)\nRemarques : 
+ 9h20-6h40-8h40 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251021T153000
+DTEND:20251021T165000
+UID:2054426-73
+SUMMARY:TD info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:Amphi 121-vidéo (Bât 26- RdC)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1INFO 1B1\, M1INFO 1B2\nSalle : Amphi 121-vid
+ éo (Bât 26- RdC)\nRemarques : 9h20-6h40-8h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251104T153000
+DTEND:20251104T165000
+UID:2054452-74
+SUMMARY:TD info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1INFO 1B1\, M1INFO 1B2\nSalle : sa TD 45 (Bâ
+ t 14)\nRemarques : 8/8/8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251118T153000
+DTEND:20251118T165000
+UID:2057863-75
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info 1-vidéo/badge (Bât 2)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info 1-vidéo/badge (Bât 2)\nRemarques : 10\,66
+ /5\,33/8 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251202T153000
+DTEND:20251202T165000
+UID:2057864-76
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info I01-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info I01-vidéo (Bât 15-C I E)\nRemarques : 10\
+ ,66/5\,33/8 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251209T153000
+DTEND:20251209T165000
+UID:2057865-77
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info I01-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info I01-vidéo (Bât 15-C I E)\nRemarques : 10\
+ ,66/5\,33/8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251216T153000
+DTEND:20251216T165000
+UID:2057878-78
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info I121-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info I121-vidéo (Bât 15-C I E)\nRemarques : GP
+ 2 10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251118T170000
+DTEND:20251118T182000
+UID:2057866-79
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info 1-vidéo/badge (Bât 2)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info 1-vidéo/badge (Bât 2)\nRemarques : 10\,66
+ /5\,33/8 GR2
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251202T170000
+DTEND:20251202T182000
+UID:2057872-80
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info 1-vidéo/badge (Bât 2)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info 1-vidéo/badge (Bât 2)\nRemarques : GR2
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251209T170000
+DTEND:20251209T182000
+UID:2196511-81
+SUMMARY:TP info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:salle info I01-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : salle info I01-vidéo (Bât 15-C I E)\nRemarques : 10h
+ 40-5h20-8 gr 2
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251015T080000
+DTEND:20251015T092000
+UID:2056786-82
+SUMMARY:CM info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, BOUSSE\, Erwan
+LOCATION:Amphi F - Rosalind Franklin (Bât 28)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : BOUSSE\, Erwan\nGroupe : M1INFO\nSalle : Amphi 
+ F - Rosalind Franklin (Bât 28)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251029T080000
+DTEND:20251029T193000
+UID:2300711-83
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251224T080000
+DTEND:20251224T193000
+UID:2300711-84
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250910T093000
+DTEND:20250910T105000
+UID:1633668-85
+SUMMARY:CM info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 20 (Bâ
+ t 18-B U)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250917T093000
+DTEND:20250917T105000
+UID:2529655-86
+SUMMARY:CM info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 20 (Bâ
+ t 18-B U)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250924T093000
+DTEND:20250924T105000
+UID:1633670-87
+SUMMARY:CM info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 20 (Bâ
+ t 18-B U)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251008T093000
+DTEND:20251008T105000
+UID:2057908-88
+SUMMARY:CM info - Interactions Humain-Machine (XMS1IE030)\, PIGEAU\, Antoi
+ ne
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PIGEAU\, Antoine\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 20 (B
+ ât 18-B U)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251022T093000
+DTEND:20251022T105000
+UID:2174101-89
+SUMMARY:TP info - Interactions Humain-Machine (XMS1IE030)\, PIGEAU\, Antoi
+ ne
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PIGEAU\, Antoine\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : salle info 
+ I03-vidéo (Bât 15-C I E)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251022T093000
+DTEND:20251022T105000
+UID:2532913-90
+SUMMARY:TP info - Interactions Humain-Machine (XMS1IE030)\, PIGEAU\, Antoi
+ ne
+LOCATION:salle info I05-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PIGEAU\, Antoine\nGroupe : M1DS\nSalle : salle info I05-vidéo (Bât 1
+ 5-C I E)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251105T093000
+DTEND:20251105T105000
+UID:2057953-91
+SUMMARY:CM info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 23 (Bât 18-B U)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 23 (Bâ
+ t 18-B U)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251112T093000
+DTEND:20251112T105000
+UID:2057954-92
+SUMMARY:CM info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 24 (Bât 18-B U)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 24 (Bâ
+ t 18-B U)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251119T093000
+DTEND:20251119T105000
+UID:2057955-93
+SUMMARY:CM info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 24 (Bât 18-B U)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 24 (Bâ
+ t 18-B U)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250910T110000
+DTEND:20250910T122000
+UID:2057898-94
+SUMMARY:TD info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 20 (Bâ
+ t 18-B U)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250917T110000
+DTEND:20250917T122000
+UID:2529730-95
+SUMMARY:TD info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 214 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 214 (B
+ ât 26- 1er ét.)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250924T110000
+DTEND:20250924T122000
+UID:2057900-96
+SUMMARY:TD info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 214 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 214 (B
+ ât 26- 1er ét.)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251008T110000
+DTEND:20251008T122000
+UID:1679193-97
+SUMMARY:CM info - Interactions Humain-Machine (XMS1IE030)\, PIGEAU\, Antoi
+ ne
+LOCATION:sa TD 214 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PIGEAU\, Antoine\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 214 (
+ Bât 26- 1er ét.)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251015T110000
+DTEND:20251015T122000
+UID:2174098-98
+SUMMARY:TP info - Interactions Humain-Machine (XMS1IE030)\, PIGEAU\, Antoi
+ ne
+LOCATION:salle info I04-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PIGEAU\, Antoine\nGroupe : M1DS\nSalle : salle info I04-vidéo (Bât 1
+ 5-C I E)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251022T110000
+DTEND:20251022T122000
+UID:2057957-99
+SUMMARY:TP info - Interactions Humain-Machine (XMS1IE030)\, PIGEAU\, Antoi
+ ne
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PIGEAU\, Antoine\nGroupe : M1DS\nSalle : salle info I03-vidéo (Bât 1
+ 5-C I E)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251105T110000
+DTEND:20251105T122000
+UID:2529864-100
+SUMMARY:TD info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 212 (B
+ ât 26- 1er ét.)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251112T110000
+DTEND:20251112T122000
+UID:2529870-101
+SUMMARY:TD info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 214 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 214 (B
+ ât 26- 1er ét.)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251119T110000
+DTEND:20251119T122000
+UID:2057960-102
+SUMMARY:TD info - Interactions Humain-Machine (XMS1IE030)\, PRIE\, Yannick
+LOCATION:sa TD 02 (Bât 1-Admin)
+DESCRIPTION:\nMatière : Interactions Humain-Machine (XMS1IE030)\nPersonne
+ l : PRIE\, Yannick\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 02 (Bâ
+ t 1-Admin)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250910T140000
+DTEND:20250910T152000
+UID:1602839-103
+SUMMARY:CM info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle : sa TD
+  U5 (Bât 2)\nRemarques : 8-8-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250917T140000
+DTEND:20250917T152000
+UID:2164254-104
+SUMMARY:CM info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1M-CMI-IS\, M1ORO\,
+  M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250924T140000
+DTEND:20250924T152000
+UID:2164255-105
+SUMMARY:CM info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1M-CMI-IS\, M1ORO\,
+  M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251001T140000
+DTEND:20251001T152000
+UID:2662487-106
+SUMMARY:CM info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1M-CMI-IS\, M1ORO\,
+  M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 12/12/0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251008T140000
+DTEND:20251008T152000
+UID:2662629-107
+SUMMARY:CM info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1M-CMI-IS\, M1ORO\,
+  M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 12/12/0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251015T140000
+DTEND:20251015T152000
+UID:2662642-108
+SUMMARY:CM info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1M-CMI-IS\, M1ORO\,
+  M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 12/12/0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251022T140000
+DTEND:20251022T152000
+UID:2662663-109
+SUMMARY:CM info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1M-CMI-IS\, M1ORO\,
+  M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 12/12/0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251105T140000
+DTEND:20251105T152000
+UID:2662664-110
+SUMMARY:CM info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1M-CMI-IS\, M1ORO\,
+  M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 12/12/0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251112T140000
+DTEND:20251112T152000
+UID:2662664-111
+SUMMARY:CM info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1M-CMI-IS\, M1ORO\,
+  M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 12/12/0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251119T140000
+DTEND:20251119T152000
+UID:2188239-112
+SUMMARY:TD info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD U5 (Bât 2)\
+ nRemarques : 12/12/0 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250910T153000
+DTEND:20250910T165000
+UID:1602840-113
+SUMMARY:CM info - Données massives et cloud (XMS1IE071)\, MOLLI\, Pascal
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : M1ALMA\, M1ATAL\, M1DS\, M1VICO\nSalle : sa TD
+  U5 (Bât 2)\nRemarques : 8-8-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250917T153000
+DTEND:20250917T165000
+UID:1625280-114
+SUMMARY:CM info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1M-CMI-IS\, M1ORO\,
+  M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 12-12-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250924T153000
+DTEND:20250924T165000
+UID:1630279-115
+SUMMARY:TD info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD 20 (Bât 18-
+ B U)\nRemarques : 12-12-0 TD GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251001T153000
+DTEND:20251001T165000
+UID:2065420-116
+SUMMARY:TD info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD U5 (Bât 2)\
+ nRemarques : 12/12/0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251008T153000
+DTEND:20251008T165000
+UID:2188022-117
+SUMMARY:TD info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD U5 (Bât 2)\
+ nRemarques : 12/12/0 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251015T153000
+DTEND:20251015T165000
+UID:2188023-118
+SUMMARY:TD info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD U5 (Bât 2)\
+ nRemarques : 12/12/0 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251022T153000
+DTEND:20251022T165000
+UID:2188024-119
+SUMMARY:TD info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD U5 (Bât 2)\
+ nRemarques : 12/12/0 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251105T153000
+DTEND:20251105T165000
+UID:2188025-120
+SUMMARY:TD info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD U5 (Bât 2)\
+ nRemarques : 12/12/0 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251112T153000
+DTEND:20251112T165000
+UID:2188026-121
+SUMMARY:TD info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD U5 (Bât 2)\
+ nRemarques : 12/12/0 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251119T153000
+DTEND:20251119T165000
+UID:2188027-122
+SUMMARY:TD info - Métaheuristiques (XMS1IE050)\, GANDIBLEUX\, Xavier
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Métaheuristiques (XMS1IE050)\nPersonnel : GANDIB
+ LEUX\, Xavier\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : sa TD U5 (Bât 2)\
+ nRemarques : 12/12/0 GR1
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251002T080000
+DTEND:20251002T092000
+UID:2056068-123
+SUMMARY:CM info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, BOUSSE\, Erwan
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : BOUSSE\, Erwan\nGroupe : M1INFO\nSalle : AMPHI 
+ Louis PASTEUR (Bât 2)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251009T080000
+DTEND:20251009T092000
+UID:2056100-124
+SUMMARY:CM info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, BOUSSE\, Erwan
+LOCATION:Amphi G - Rose DIENG-KUNTZ (Bât 28)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : BOUSSE\, Erwan\nGroupe : M1INFO\nSalle : Amphi 
+ G - Rose DIENG-KUNTZ (Bât 28)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251023T080000
+DTEND:20251023T092000
+UID:2325491-125
+SUMMARY:Contrôle continu - Graphes et Complexité (XMS1IE010)\, BECHET\, 
+ Denis\, PERRIN\, Matthieu\, RUSU-ROBINI\, Irena
+LOCATION:Amphi F - Rosalind Franklin (Bât 28)\, Amphi G - Rose DIENG-KUNT
+ Z (Bât 28)\, sa TD 41 (Bât 14)
+DESCRIPTION:\nMatière : Graphes et Complexité (XMS1IE010)\nPersonnel : B
+ ECHET\, Denis\, PERRIN\, Matthieu\, RUSU-ROBINI\, Irena\nGroupe : CC\, M1I
+ NFO\nSalle : Amphi F - Rosalind Franklin (Bât 28)\, Amphi G - Rose DIENG-
+ KUNTZ (Bât 28)\, sa TD 41 (Bât 14)\nRemarques : 10\,66/9\,33/4
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251030T080000
+DTEND:20251030T193000
+UID:2300712-126
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251225T080000
+DTEND:20251225T193000
+UID:2300712-127
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251113T080000
+DTEND:20251113T092000
+UID:2382103-128
+SUMMARY:CM info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, BOUSSE\, Erwan
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : BOUSSE\, Erwan\nGroupe : M1INFO\nSalle : AMPHI 
+ Louis PASTEUR (Bât 2)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251120T080000
+DTEND:20251120T092000
+UID:2056794-129
+SUMMARY:CM info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, BOUSSE\, Erwan
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : BOUSSE\, Erwan\nGroupe : M1INFO\nSalle : AMPHI 
+ Louis PASTEUR (Bât 2)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250925T093000
+DTEND:20250925T105000
+UID:2056539-130
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD 208-îlot (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD 208-îlot (Bât 26- 1er 
+ ét.)\nRemarques : 0-16-0 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251002T093000
+DTEND:20251002T105000
+UID:2056544-131
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD 23 (Bât 18-B U)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD 23 (Bât 18-B U)\nRemarq
+ ues : 0-16-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251016T093000
+DTEND:20251016T105000
+UID:2056545-132
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD 20 (Bât 18-B U)\nRemarq
+ ues : 0-16-0 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251106T093000
+DTEND:20251106T105000
+UID:1723555-133
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD 212 (Bât 26- 1er ét.)\
+ nRemarques : 0-16-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251120T093000
+DTEND:20251120T105000
+UID:2056583-134
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD 212 (Bât 26- 1er ét.)\
+ nRemarques : 0-16-0 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251204T093000
+DTEND:20251204T105000
+UID:1723554-135
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD 20 (Bât 18-B U)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD 20 (Bât 18-B U)\nRemarq
+ ues : 0-16-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251016T110000
+DTEND:20251016T122000
+UID:2759996-136
+SUMMARY:TP info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, QUEMENEUR\, Brieuc
+LOCATION:salle info I042-vidéo (Bât 14)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : QUEMENEUR\, Brieuc\nGroupe : M1INFO 1B2\nSalle 
+ : salle info I042-vidéo (Bât 14)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251023T110000
+DTEND:20251023T122000
+UID:2057997-137
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 10 (Bât 1-Admin)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 10 (Bât 1-Admin)\nRemarques : 5h20-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251106T110000
+DTEND:20251106T122000
+UID:2056072-138
+SUMMARY:CM info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, BOUSSE\, Erwan
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : BOUSSE\, Erwan\nGroupe : M1INFO\nSalle : AMPHI 
+ Louis PASTEUR (Bât 2)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251113T110000
+DTEND:20251113T122000
+UID:2180025-139
+SUMMARY:TP info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, QUEMENEUR\, Brieuc
+LOCATION:salle info I125-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : QUEMENEUR\, Brieuc\nGroupe : M1INFO 1B2\nSalle 
+ : salle info I125-vidéo (Bât 15-C I E)\nRemarques : 10h40-0-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251127T110000
+DTEND:20251127T122000
+UID:2180036-140
+SUMMARY:TP info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, QUEMENEUR\, Brieuc
+LOCATION:salle info I019-vidéo/badge (Bât 15-C I E)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : QUEMENEUR\, Brieuc\nGroupe : M1INFO 1B2\nSalle 
+ : salle info I019-vidéo/badge (Bât 15-C I E)\nRemarques : 10h40-0-0-13h2
+ 0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250911T140000
+DTEND:20250911T152000
+UID:1648353-141
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD 22 (Bât 18-B U)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD 22 (Bât 18-B U)\nRemarq
+ ues : 0-16-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250918T140000
+DTEND:20250918T152000
+UID:1602655-142
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD U5 (Bât 2)\nRemarques :
+  0-16-0 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251023T140000
+DTEND:20251023T152000
+UID:1648352-143
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD 15 (Bât 1-Admin)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD 15 (Bât 1-Admin)\nRemar
+ ques : 0-16-0 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251113T140000
+DTEND:20251113T152000
+UID:2056588-144
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD U5 (Bât 2)\nRemarques :
+  0-16-0 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251120T140000
+DTEND:20251120T152000
+UID:2190662-145
+SUMMARY:TP info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, QUEMENEUR\, Brieuc
+LOCATION:salle info I040-vidéo (Bât 14)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : QUEMENEUR\, Brieuc\nGroupe : M1INFO 1B2\nSalle 
+ : salle info I040-vidéo (Bât 14)\nRemarques : 10h40-0-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251127T140000
+DTEND:20251127T152000
+UID:2056590-146
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD 41 (Bât 14)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD 41 (Bât 14)\nRemarques 
+ : 0-16-0 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251204T140000
+DTEND:20251204T152000
+UID:2190663-147
+SUMMARY:TP info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, QUEMENEUR\, Brieuc
+LOCATION:salle info I012-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : QUEMENEUR\, Brieuc\nGroupe : M1INFO 1B2\nSalle 
+ : salle info I012-vidéo (Bât 15-C I E)\nRemarques : 10h40-0-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251211T140000
+DTEND:20251211T160000
+UID:2325574-148
+SUMMARY:Contrôle continu - Données massives et cloud (XMS1IE071)\, MOLLI
+ \, Pascal
+LOCATION:Amphi A - Blaise PASCAL (Bât 1-Admin)
+DESCRIPTION:\nMatière : Données massives et cloud (XMS1IE071)\nPersonnel
+  : MOLLI\, Pascal\nGroupe : CC\, M1INFO\nSalle : Amphi A - Blaise PASCAL (
+ Bât 1-Admin)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251218T140000
+DTEND:20251218T152000
+UID:2211256-149
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I03-vidéo (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250918T153000
+DTEND:20250918T165000
+UID:2141237-150
+SUMMARY:CM info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, BOUSSE\, Erwan
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : BOUSSE\, Erwan\nGroupe : M1INFO\nSalle : AMPHI 
+ Louis PASTEUR (Bât 2)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250925T153000
+DTEND:20250925T165000
+UID:2416556-151
+SUMMARY:CM info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, BOUSSE\, Erwan
+LOCATION:AMPHI Louis PASTEUR (Bât 2)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : BOUSSE\, Erwan\nGroupe : M1INFO\nSalle : AMPHI 
+ Louis PASTEUR (Bât 2)
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251009T153000
+DTEND:20251009T165000
+UID:2759995-152
+SUMMARY:TP info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, QUEMENEUR\, Brieuc
+LOCATION:salle info I047-vidéo/badge (Bât 14)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : QUEMENEUR\, Brieuc\nGroupe : M1INFO 1B2\nSalle 
+ : salle info I047-vidéo/badge (Bât 14)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251023T153000
+DTEND:20251023T165000
+UID:2179993-153
+SUMMARY:TP info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, QUEMENEUR\, Brieuc
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : QUEMENEUR\, Brieuc\nGroupe : M1INFO 1B2\nSalle 
+ : salle info I03-vidéo (Bât 15-C I E)\nRemarques : 10h40-0-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251106T153000
+DTEND:20251106T165000
+UID:2180007-154
+SUMMARY:TP info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, QUEMENEUR\, Brieuc
+LOCATION:salle info 2-vidéo/Badge (Bât 2)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : QUEMENEUR\, Brieuc\nGroupe : M1INFO 1B2\nSalle 
+ : salle info 2-vidéo/Badge (Bât 2)\nRemarques : 10h40-0-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251113T153000
+DTEND:20251113T165000
+UID:2810576-155
+SUMMARY:TD anglais - Anglais scientifique (XMS1AE010)\, LABARBE\, Laurie
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Anglais scientifique (XMS1AE010)\nPersonnel : LAB
+ ARBE\, Laurie\nGroupe : M1INFO TD3\nSalle : sa TD U5 (Bât 2)\nRemarques :
+  0-16-0 
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251218T153000
+DTEND:20251218T165000
+UID:2211259-156
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I03-vidéo (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250925T160000
+DTEND:20250925T220000
+UID:2489715-157
+SUMMARY:Evènementiel
+LOCATION:
+DESCRIPTION:\nGroupe : évènements campus Lombarderie\, L1\, L2\, L3\, L3
+ P\, M1\, M2\, TREMPLIN\nRemarques : Festival de rentrée - Nantes Universi
+ té
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251009T170000
+DTEND:20251009T182000
+UID:2644485-158
+SUMMARY:TP info - Développement et exploitation - Dev0ps et Data0ps (XMS1
+ IE080)\, QUEMENEUR\, Brieuc
+LOCATION:salle info I047-vidéo/badge (Bât 14)
+DESCRIPTION:\nMatière : Développement et exploitation - Dev0ps et Data0p
+ s (XMS1IE080)\nPersonnel : QUEMENEUR\, Brieuc\nGroupe : M1INFO 1B2\nSalle 
+ : salle info I047-vidéo/badge (Bât 14)\nRemarques : 10h40-0-13h20
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251031T080000
+DTEND:20251031T193000
+UID:2300713-159
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251226T080000
+DTEND:20251226T193000
+UID:2300713-160
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2\, TREMPLIN
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250926T093000
+DTEND:20250926T105000
+UID:2057974-161
+SUMMARY:CM info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD U6 (Bât 2)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD U6 (Bât 2)\nRemarques : 5h20-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251003T093000
+DTEND:20251003T105000
+UID:2808891-162
+SUMMARY:CM info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 45 (Bât 14)\nRemarques : 5h20-18h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251010T093000
+DTEND:20251010T105000
+UID:2808892-163
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 45 (Bât 14)\nRemarques : 5h20-18h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251024T093000
+DTEND:20251024T105000
+UID:1668692-164
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 28 (Bât 18-B U)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 28 (Bât 18-B U)\nRemarques : 5h20-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251107T093000
+DTEND:20251107T105000
+UID:1651740-165
+SUMMARY:CM info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 24 (Bât 18-B U)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 24 (Bât 18-B U)\nRemarques : 5h20-18h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251114T093000
+DTEND:20251114T105000
+UID:2327954-166
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 5h20-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251128T093000
+DTEND:20251128T105000
+UID:2734016-167
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 212 (Bât 26- 1er ét.)\nRemarques : 5h20-18h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251205T093000
+DTEND:20251205T105000
+UID:2211257-168
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I03-vidéo (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251212T093000
+DTEND:20251212T105000
+UID:2211257-169
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I03-vidéo (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250926T110000
+DTEND:20250926T122000
+UID:2057982-170
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:Amphi 111- Maria SKLODOWSKA-CURIE Vidéo (Bât 26- RdC)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : Amphi 111- Maria SKLODOWSKA-CURIE Vidéo (Bât 26- RdC)\nRema
+ rques : 5h20-18h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251003T110000
+DTEND:20251003T122000
+UID:2057983-171
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 45 (Bât 14)\nRemarques : 5h20-18h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251010T110000
+DTEND:20251010T122000
+UID:2327957-172
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 45 (Bât 14)\nRemarques : 5h20-18h40Partie Pratique
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251107T110000
+DTEND:20251107T122000
+UID:2327953-173
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 24 (Bât 18-B U)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 24 (Bât 18-B U)\nRemarques : 5h20-18h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251114T110000
+DTEND:20251114T122000
+UID:1651845-174
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD U5 (Bât 2)\nRemarques : Partie Pratique5h20-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251121T110000
+DTEND:20251121T122000
+UID:2057998-175
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 22 (Bât 18-B U)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 22 (Bât 18-B U)\nRemarques : 5h20-18h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251128T110000
+DTEND:20251128T122000
+UID:2734017-176
+SUMMARY:TD info - Structures et stratégies pour la résolution de pro (XM
+ S1IE041)\, QUINIOU\, Solen
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Structures et stratégies pour la résolution de 
+ pro (XMS1IE041)\nPersonnel : QUINIOU\, Solen\nGroupe : M1ATAL\, M1DS\, M1V
+ ICO\nSalle : sa TD 212 (Bât 26- 1er ét.)\nRemarques : 5h20-18h40
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251205T110000
+DTEND:20251205T122000
+UID:2211260-177
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I03-vidéo (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251212T110000
+DTEND:20251212T122000
+UID:2211260-178
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I03-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I03-vidéo (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251003T140000
+DTEND:20251003T152000
+UID:2198364-179
+SUMMARY:CM info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 212 (Bât 26- 1er ét.)\nRemarques : 10h40-5h20-
+ 8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251017T140000
+DTEND:20251017T152000
+UID:2125824-180
+SUMMARY:CM info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD U5 (Bât 2)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD U5 (Bât 2)\nRemarques : 10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251107T140000
+DTEND:20251107T152000
+UID:2058003-181
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I047-vidéo/badge (Bât 14)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I047-vidéo/badge (Bât 14)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251114T140000
+DTEND:20251114T152000
+UID:2175066-182
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I125-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I125-vidéo (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251121T140000
+DTEND:20251121T152000
+UID:2175067-183
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I124-vidéo/badge (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I124-vidéo/badge (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251128T140000
+DTEND:20251128T152000
+UID:1682769-184
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I124-vidéo/badge (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I124-vidéo/badge (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251212T140000
+DTEND:20251212T152000
+UID:2189064-185
+SUMMARY:TD info - Applications industrielles sur les données (XMS1IE043)\
+ , COLLET\, Sébastien
+LOCATION:sa TD 21 (Bât 18-B U)
+DESCRIPTION:\nMatière : Applications industrielles sur les données (XMS1
+ IE043)\nPersonnel : COLLET\, Sébastien\nGroupe : M1ATAL\, M1DS\, M1VICO\n
+ Salle : sa TD 21 (Bât 18-B U)\nRemarques : 0-5h20-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251003T153000
+DTEND:20251003T165000
+UID:2060288-186
+SUMMARY:TD info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 212 (Bât 26- 1er ét.)\nRemarques : GP 1 10h40-
+ 5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251017T153000
+DTEND:20251017T165000
+UID:2060261-187
+SUMMARY:TD info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 45 (Bât 14)\nRemarques : GP 1 10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251107T153000
+DTEND:20251107T165000
+UID:2058005-188
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I047-vidéo/badge (Bât 14)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I047-vidéo/badge (Bât 14)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251114T153000
+DTEND:20251114T165000
+UID:2175069-189
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I125-vidéo (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I125-vidéo (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251121T153000
+DTEND:20251121T165000
+UID:2175070-190
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I124-vidéo/badge (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I124-vidéo/badge (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251128T153000
+DTEND:20251128T165000
+UID:2058010-191
+SUMMARY:TD info - Projet d'intelligence artificielle (XMS1IE042)\, BRUCKER
+ T\, Alexandre
+LOCATION:salle info I124-vidéo/badge (Bât 15-C I E)
+DESCRIPTION:\nMatière : Projet d'intelligence artificielle (XMS1IE042)\nP
+ ersonnel : BRUCKERT\, Alexandre\nGroupe : M1ATAL\, M1DS\, M1VICO\nSalle : 
+ salle info I124-vidéo/badge (Bât 15-C I E)\nRemarques : 0-18h40-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251212T153000
+DTEND:20251212T165000
+UID:2189066-192
+SUMMARY:TD info - Applications industrielles sur les données (XMS1IE043)\
+ , COLLET\, Sébastien
+LOCATION:sa TD 21 (Bât 18-B U)
+DESCRIPTION:\nMatière : Applications industrielles sur les données (XMS1
+ IE043)\nPersonnel : COLLET\, Sébastien\nGroupe : M1ATAL\, M1DS\, M1VICO\n
+ Salle : sa TD 21 (Bât 18-B U)\nRemarques : 0-5h20-0
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251003T170000
+DTEND:20251003T182000
+UID:2198366-193
+SUMMARY:TD info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 212 (Bât 26- 1er ét.)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 212 (Bât 26- 1er ét.)\nRemarques : GP 2 10h40-
+ 5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251017T170000
+DTEND:20251017T182000
+UID:2060264-194
+SUMMARY:TD info - Analyse  exploratoire de données (XMS1IE060)\, LE CAPIT
+ AINE\, Hoel
+LOCATION:sa TD 45 (Bât 14)
+DESCRIPTION:\nMatière : Analyse  exploratoire de données (XMS1IE060)\nPe
+ rsonnel : LE CAPITAINE\, Hoel\nGroupe : M1ATAL\, M1CMI-OPTIM\, M1DS\, M1OR
+ O\, M1VICO\nSalle : sa TD 45 (Bât 14)\nRemarques : GP 2 10h40-5h20-8
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251101T080000
+DTEND:20251101T193000
+UID:2300714-195
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251227T080000
+DTEND:20251227T193000
+UID:2300714-196
+SUMMARY:Vacances
+LOCATION:
+DESCRIPTION:\nGroupe : L1\, L2\, L3\, M1\, M2
+CATEGORIES:CELCAT Timetabler (vcal) - 2025
+DTSTAMP:20251022T052022
+END:VEVENT
+END:VCALENDAR
